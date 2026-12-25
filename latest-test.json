@@ -13,9 +13,9 @@
                     "changelog":  "Тест."
                 },
     "tv":  {
-               "version":  "1.31",
-               "url":  "https://api.github.com/repos/whisa777/TurboBeeVPN-test/releases/assets/941342784",
-               "size":  78470125,
-               "changelog":  "ТВ: убрана внутренняя рамка у названия серверов; исправлено согласование HTTP/2 для XHTTP+TLS, дополнены маршруты YouTube и проверки сети Google."
+               "version":  "1.32",
+               "url":  "https://api.github.com/repos/whisa777/TurboBeeVPN-test/releases/assets/941758070",
+               "size":  78574331,
+               "changelog":  "ТВ: исправлена проверка подписи обновления с совместимостью v1/v2; одна рамка у названий серверов; XHTTP+TLS и маршруты YouTube/Google."
            }
 }
