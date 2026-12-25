@@ -13,9 +13,9 @@
                     "changelog":  "Тест."
                 },
     "tv":  {
-               "version":  "1.33",
-               "url":  "https://api.github.com/repos/whisa777/TurboBeeVPN-test/releases/assets/941935255",
-               "size":  78574338,
-               "changelog":  "ТВ: версия 1.33 для проверки обновления из приложения."
+               "version":  "1.34",
+               "url":  "https://api.github.com/repos/whisa777/TurboBeeVPN-test/releases/assets/942262472",
+               "size":  78628264,
+               "changelog":  "ТВ 1.34: навигация и список ключей, счётчики трафика, очистка логов и обновлённый баннер."
            }
 }
