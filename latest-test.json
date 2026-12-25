@@ -13,9 +13,9 @@
                     "changelog":  "Тест."
                 },
     "tv":  {
-               "version":  "1.35",
-               "url":  "https://api.github.com/repos/whisa777/TurboBeeVPN-test/releases/assets/942357390",
-               "size":  78629071,
-               "changelog":  "ТВ 1.35: исправлен фокус после пинга и обновления ключей, смягчена подсветка серверов, обновлён баннер лаунчера."
+               "version":  "1.36",
+               "url":  "https://api.github.com/repos/whisa777/TurboBeeVPN-test/releases/assets/942450826",
+               "size":  78631630,
+               "changelog":  "ТВ 1.36: автоматическое обновление подписок раз в 2 часа; цветные обозначения VLESS, Reality, TLS и транспорта."
            }
 }
