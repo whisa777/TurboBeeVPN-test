@@ -11,5 +11,11 @@
                     "url":  "https://api.github.com/repos/whisa777/TurboBeeVPN-test/releases/assets/790981178",
                     "size":  40106978,
                     "changelog":  "Тест."
-                }
+                },
+    "tv":  {
+               "version":  "1.30",
+               "url":  "https://api.github.com/repos/whisa777/TurboBeeVPN-test/releases/assets/941122756",
+               "size":  78469813,
+               "changelog":  "Тест ТВ: привязка обновлений к тестовому каналу, исправления Ethernet (физическая сеть, локальные маршруты, MTU 1400) и расширенная диагностика сети."
+           }
 }
